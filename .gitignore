@@ -1,0 +1,44 @@
+# Compiled class files
+*.class
+bin/
+target/
+
+# Log files
+*.log
+
+# Package Files
+*.jar
+!lib/*.jar
+
+# Database credentials - IL FILE CHE VUOI NASCONDERE
+src/db/DBConnection.java
+db.properties
+config.properties
+*.env
+
+# IDE - VS Code
+.vscode/
+
+# IDE - Eclipse
+.settings/
+.classpath
+.project
+
+# IDE - IntelliJ
+.idea/
+*.iml
+out/
+
+# Maven
+target/
+pom.xml.tag
+
+# MacOS
+.DS_Store
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Ignora un file specifico
+src/db/DBConnection.java
