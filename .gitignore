@@ -10,7 +10,7 @@ target/
 *.jar
 !lib/*.jar
 
-# Database credentials - IL FILE CHE VUOI NASCONDERE
+# Database credentials
 src/db/DBConnection.java
 db.properties
 config.properties
@@ -31,14 +31,16 @@ out/
 
 # Maven
 target/
-pom.xml.tag
 
 # MacOS
 .DS_Store
 
 # Windows
 Thumbs.db
-desktop.ini
 
-# Ignora un file specifico
+# Sensitive files
 src/db/DBConnection.java
+
+
+
+
